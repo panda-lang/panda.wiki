@@ -1,3 +1,3 @@
-
-***
-In case of any problems, questions and feature requests, visit the [Panda :: Issues](https://github.com/panda-lang/panda/issues) section and post a new one
+<center>
+In case of any problems, questions and feature requests, visit the <a href="https://github.com/panda-lang/panda/issues">Panda :: Issues</a> section and post a new one.
+</center>
