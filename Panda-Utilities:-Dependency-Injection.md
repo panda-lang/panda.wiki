@@ -88,8 +88,8 @@ Process finished with exit code 0
 Full example is available here -> [DependencyInjectionWikiTest.java](https://github.com/panda-lang/panda/blob/master/panda-utilities/src/test/java/org/panda_lang/utilities/inject/DependencyInjectionWikiTest.java)
 
 ### Wired structures
-Wired,_ or to be more appropriate - weird_, structures allow us to annotate properties using the metadata format.
-**It should be treated only as some kind of funny feature and should not be used in serious projects**.
+Wired, _or to be more appropriate - weird_, structures allow us to annotate properties using the metadata format.
+**It should be treated only as some kind of funny feature and should not be used in a serious projects**.
 
 ```java
 @Wired({
@@ -98,4 +98,4 @@ Wired,_ or to be more appropriate - weird_, structures allow us to annotate prop
 void wired(String value) { }
 ```
 
-Considering the possibilities of wired annotations, it might be tricky workaround to use some external annotations which are not marked as `@Injectable` and to change (_not improve_) the readability of methods with a thousand of annotated parameters.
+Considering the possibilities of wired annotations, it might be tricky workaround to use some external annotations which are not marked as `@Injectable` and to change (_not improve_) the readability of methods with a hundred of annotated parameters.
